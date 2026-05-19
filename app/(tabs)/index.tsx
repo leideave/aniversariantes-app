@@ -188,9 +188,9 @@ export default function HomeScreen() {
         onChangeText={setAniversario}
       />
 
-      {/* CAMPO POLO */}
+      {/* CAMPO POLO LIVRE */}
       <TextInput
-        placeholder="Digite o nome do Polo"
+        placeholder="Digite qualquer nome de Polo"
         style={styles.input}
         value={polo}
         onChangeText={setPolo}
@@ -230,7 +230,6 @@ export default function HomeScreen() {
             📅 {aluno.aniversario}
           </Text>
 
-          {/* MOSTRAR O POLO */}
           <Text style={styles.info}>
             📍 Polo: {aluno.polo}
           </Text>
@@ -278,7 +277,6 @@ export default function HomeScreen() {
             📅 {aluno.aniversario}
           </Text>
 
-          {/* MOSTRAR O POLO */}
           <Text style={styles.info}>
             📍 Polo: {aluno.polo}
           </Text>
